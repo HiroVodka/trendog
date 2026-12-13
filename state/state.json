@@ -1,5 +1,5 @@
 {
-  "lastRunJstDate": "2026-12-11",
+  "lastRunJstDate": "2026-12-13",
   "itemsState": {
     "hackernews:47214645": {
       "score": 744,
@@ -257,154 +257,154 @@
       "lastSeen": "2026-03-04T00:48:54.398Z"
     },
     "hatena:1": {
-      "score": 614,
+      "score": 69,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hatena:2": {
-      "score": 139,
+      "score": 116,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hatena:3": {
-      "score": 95,
+      "score": 319,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hatena:4": {
-      "score": 61,
+      "score": 56,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hatena:5": {
-      "score": 64,
+      "score": 70,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hatena:6": {
-      "score": 32,
+      "score": 40,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hatena:7": {
-      "score": 34,
+      "score": 42,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hatena:8": {
-      "score": 95,
-      "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
-    },
-    "hatena:9": {
-      "score": 19,
-      "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
-    },
-    "hatena:10": {
       "score": 27,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
-    "hatena:11": {
-      "score": 9,
+    "hatena:9": {
+      "score": 122,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
-    "hatena:12": {
-      "score": 11,
-      "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
-    },
-    "hatena:13": {
-      "score": 38,
-      "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
-    },
-    "hatena:14": {
-      "score": 16,
-      "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
-    },
-    "hatena:15": {
-      "score": 339,
-      "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
-    },
-    "hatena:16": {
-      "score": 16,
-      "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
-    },
-    "hatena:17": {
-      "score": 4,
-      "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
-    },
-    "hatena:18": {
-      "score": 12,
-      "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
-    },
-    "hatena:19": {
-      "score": 6,
-      "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
-    },
-    "hatena:20": {
-      "score": 24,
-      "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
-    },
-    "hatena:21": {
+    "hatena:10": {
       "score": 8,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hatena:11": {
+      "score": 13,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hatena:12": {
+      "score": 153,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hatena:13": {
+      "score": 61,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hatena:14": {
+      "score": 19,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hatena:15": {
+      "score": 9,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hatena:16": {
+      "score": 43,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hatena:17": {
+      "score": 12,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hatena:18": {
+      "score": 10,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hatena:19": {
+      "score": 18,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hatena:20": {
+      "score": 6,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hatena:21": {
+      "score": 60,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hatena:22": {
       "score": 5,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hatena:23": {
-      "score": 5,
+      "score": 83,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hatena:24": {
-      "score": 17,
+      "score": 26,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hatena:25": {
-      "score": 13,
+      "score": 9,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hatena:26": {
-      "score": 4,
+      "score": 9,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hatena:27": {
-      "score": 9,
+      "score": 15,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hatena:28": {
-      "score": 22,
+      "score": 23,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hatena:29": {
-      "score": 9,
+      "score": 36,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hatena:30": {
-      "score": 25,
+      "score": 7,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:47215489": {
       "score": 179,
@@ -50242,14 +50242,14 @@
       "lastSeen": "2026-11-29T07:19:54.797Z"
     },
     "hackernews:50716606": {
-      "score": 243,
-      "comments": 348,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "score": 244,
+      "comments": 365,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50716605": {
-      "score": 125,
-      "comments": 823,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "score": 126,
+      "comments": 862,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50734479": {
       "score": 13,
@@ -51492,49 +51492,49 @@
       "lastSeen": "2026-12-07T08:00:12.361Z"
     },
     "hackernews:50808749": {
-      "score": 1144,
-      "comments": 651,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "score": 1162,
+      "comments": 657,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50820868": {
-      "score": 415,
-      "comments": 243,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "score": 428,
+      "comments": 244,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50798828": {
-      "score": 1282,
-      "comments": 170,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "score": 1289,
+      "comments": 171,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50797973": {
-      "score": 1027,
-      "comments": 918,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "score": 1031,
+      "comments": 922,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50796504": {
-      "score": 505,
-      "comments": 449,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "score": 509,
+      "comments": 451,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50808369": {
-      "score": 109,
-      "comments": 137,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "score": 110,
+      "comments": 139,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50795410": {
-      "score": 595,
-      "comments": 176,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "score": 597,
+      "comments": 177,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50807868": {
       "score": 59,
       "comments": 37,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50815622": {
       "score": 25,
       "comments": 14,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50819100": {
       "score": 7,
@@ -51547,9 +51547,9 @@
       "lastSeen": "2026-12-11T14:58:19.592Z"
     },
     "hackernews:50796130": {
-      "score": 20,
+      "score": 21,
       "comments": 27,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50812281": {
       "score": 18,
@@ -51827,14 +51827,14 @@
       "lastSeen": "2026-12-09T11:12:32.899Z"
     },
     "zenn:https://zenn.dev/progate/articles/progate-browser-os-overview": {
-      "score": 85,
+      "score": 87,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "zenn:https://zenn.dev/j5ik2o/articles/42b724a8f7b533": {
-      "score": 83,
+      "score": 86,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "zenn:https://zenn.dev/herobushi/articles/bf39dff1d07e9c": {
       "score": 98,
@@ -51857,9 +51857,9 @@
       "lastSeen": "2026-12-09T11:12:32.899Z"
     },
     "zenn:https://zenn.dev/nkpoid/articles/72a65bd95b6356": {
-      "score": 81,
+      "score": 84,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "zenn:https://zenn.dev/wwwave/articles/b77bc357329a5d": {
       "score": 93,
@@ -51897,29 +51897,29 @@
       "lastSeen": "2026-12-09T11:12:32.899Z"
     },
     "zenn:https://zenn.dev/harumikun/articles/9b0af8c027cc2d": {
-      "score": 86,
+      "score": 83,
       "comments": 0,
-      "lastSeen": "2026-12-09T11:12:32.899Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "zenn:https://zenn.dev/finatext/articles/a6d0bed1c06f90": {
-      "score": 85,
+      "score": 82,
       "comments": 0,
-      "lastSeen": "2026-12-09T11:12:32.899Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "zenn:https://zenn.dev/dress_code/articles/113cf87a4b76e6": {
-      "score": 84,
+      "score": 81,
       "comments": 0,
-      "lastSeen": "2026-12-09T11:12:32.899Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50852567": {
-      "score": 2,
-      "comments": 2,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "score": 15,
+      "comments": 13,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50840177": {
-      "score": 145,
-      "comments": 139,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "score": 155,
+      "comments": 149,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50822944": {
       "score": 846,
@@ -51927,14 +51927,14 @@
       "lastSeen": "2026-12-11T14:58:19.592Z"
     },
     "hackernews:50848919": {
-      "score": 5,
-      "comments": 16,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "score": 10,
+      "comments": 19,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50839855": {
       "score": 20,
       "comments": 13,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50849832": {
       "score": 5,
@@ -51942,9 +51942,9 @@
       "lastSeen": "2026-12-11T14:58:19.592Z"
     },
     "hackernews:50843707": {
-      "score": 7,
+      "score": 8,
       "comments": 1,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50849389": {
       "score": 3,
@@ -51963,8 +51963,8 @@
     },
     "hackernews:50839323": {
       "score": 20,
-      "comments": 34,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "comments": 35,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50842911": {
       "score": 11,
@@ -52012,9 +52012,9 @@
       "lastSeen": "2026-12-11T14:58:19.592Z"
     },
     "hackernews:50839235": {
-      "score": 13,
-      "comments": 2,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "score": 64,
+      "comments": 8,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50853546": {
       "score": 2,
@@ -52022,9 +52022,9 @@
       "lastSeen": "2026-12-11T14:58:19.592Z"
     },
     "hackernews:50840628": {
-      "score": 78,
-      "comments": 41,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "score": 81,
+      "comments": 50,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50852137": {
       "score": 4,
@@ -52042,9 +52042,9 @@
       "lastSeen": "2026-12-11T14:58:19.592Z"
     },
     "hackernews:50848651": {
-      "score": 86,
-      "comments": 43,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "score": 106,
+      "comments": 54,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "hackernews:50837739": {
       "score": 50,
@@ -52167,14 +52167,14 @@
       "lastSeen": "2026-12-11T14:58:19.592Z"
     },
     "zenn:https://zenn.dev/turing_motors/articles/60be102bac7cb4": {
-      "score": 100,
+      "score": 95,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "zenn:https://zenn.dev/karamage/articles/b43b54961559ea": {
-      "score": 99,
+      "score": 93,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "zenn:https://zenn.dev/kauche/articles/1f9c1f993164ee": {
       "score": 98,
@@ -52214,7 +52214,7 @@
     "zenn:https://zenn.dev/microcms/articles/b46c5028f73452": {
       "score": 91,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "zenn:https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11": {
       "score": 90,
@@ -52224,7 +52224,7 @@
     "zenn:https://zenn.dev/counterworks/articles/5859b9b190a47f": {
       "score": 89,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "zenn:https://zenn.dev/dress_code/articles/phone-number-validation": {
       "score": 88,
@@ -52237,9 +52237,9 @@
       "lastSeen": "2026-12-11T14:58:19.592Z"
     },
     "zenn:https://zenn.dev/xtm_blog/articles/e06cda9644182f": {
-      "score": 86,
+      "score": 88,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     },
     "zenn:https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540": {
       "score": 84,
@@ -52247,9 +52247,344 @@
       "lastSeen": "2026-12-11T14:58:19.592Z"
     },
     "zenn:https://zenn.dev/kmiki/books/bqml-mlops-book": {
-      "score": 82,
+      "score": 85,
       "comments": 0,
-      "lastSeen": "2026-12-11T14:58:19.592Z"
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50872798": {
+      "score": 264,
+      "comments": 536,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50865757": {
+      "score": 424,
+      "comments": 475,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50875584": {
+      "score": 3,
+      "comments": 1,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50859956": {
+      "score": 101,
+      "comments": 136,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50869932": {
+      "score": 52,
+      "comments": 58,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50874373": {
+      "score": 13,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50854831": {
+      "score": 360,
+      "comments": 154,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50869529": {
+      "score": 13,
+      "comments": 16,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50840629": {
+      "score": 61,
+      "comments": 26,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50866101": {
+      "score": 16,
+      "comments": 9,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50855370": {
+      "score": 58,
+      "comments": 22,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50872722": {
+      "score": 2,
+      "comments": 1,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50874531": {
+      "score": 2,
+      "comments": 1,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50864361": {
+      "score": 36,
+      "comments": 23,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50872431": {
+      "score": 3,
+      "comments": 4,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50866559": {
+      "score": 4,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50856923": {
+      "score": 264,
+      "comments": 135,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50867372": {
+      "score": 5,
+      "comments": 4,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50866431": {
+      "score": 14,
+      "comments": 19,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50869595": {
+      "score": 5,
+      "comments": 1,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50863889": {
+      "score": 5,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50866351": {
+      "score": 3,
+      "comments": 3,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50865535": {
+      "score": 13,
+      "comments": 2,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50861423": {
+      "score": 7,
+      "comments": 1,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50864537": {
+      "score": 4,
+      "comments": 25,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50862829": {
+      "score": 3,
+      "comments": 2,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50870618": {
+      "score": 4,
+      "comments": 2,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50875777": {
+      "score": 4,
+      "comments": 1,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50868134": {
+      "score": 106,
+      "comments": 44,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50865101": {
+      "score": 182,
+      "comments": 125,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50874946": {
+      "score": 3,
+      "comments": 2,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50863119": {
+      "score": 99,
+      "comments": 50,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50874601": {
+      "score": 2,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50874430": {
+      "score": 4,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50865651": {
+      "score": 93,
+      "comments": 36,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50864434": {
+      "score": 229,
+      "comments": 137,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50805363": {
+      "score": 39,
+      "comments": 17,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50838363": {
+      "score": 400,
+      "comments": 106,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50861666": {
+      "score": 97,
+      "comments": 40,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50868442": {
+      "score": 21,
+      "comments": 13,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50865776": {
+      "score": 29,
+      "comments": 7,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50873131": {
+      "score": 3,
+      "comments": 1,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50873120": {
+      "score": 2,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50866957": {
+      "score": 20,
+      "comments": 2,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50873017": {
+      "score": 5,
+      "comments": 3,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50867755": {
+      "score": 39,
+      "comments": 21,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50872952": {
+      "score": 3,
+      "comments": 2,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50872907": {
+      "score": 3,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50872847": {
+      "score": 2,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50862399": {
+      "score": 23,
+      "comments": 3,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50872750": {
+      "score": 2,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50862998": {
+      "score": 14,
+      "comments": 9,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50843816": {
+      "score": 18,
+      "comments": 5,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50874301": {
+      "score": 3,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50872111": {
+      "score": 5,
+      "comments": 2,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50869382": {
+      "score": 4,
+      "comments": 1,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50871923": {
+      "score": 2,
+      "comments": 1,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50871796": {
+      "score": 4,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "hackernews:50868292": {
+      "score": 4,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "zenn:https://zenn.dev/syarihu/articles/bbfb782fef0ebc": {
+      "score": 100,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "zenn:https://zenn.dev/anri99103/articles/736d6a116beb52": {
+      "score": 99,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "zenn:https://zenn.dev/microsoft/articles/261212-lean-at-zennfess": {
+      "score": 98,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "zenn:https://zenn.dev/moshjp/articles/42dab8d7d0a429": {
+      "score": 97,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "zenn:https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native": {
+      "score": 96,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "zenn:https://zenn.dev/port_inc/articles/8dd023387b5d0a": {
+      "score": 94,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "zenn:https://zenn.dev/wisevine/articles/637e3bc236fcb5": {
+      "score": 92,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
+    },
+    "zenn:https://zenn.dev/t_kitamura/articles/d4c770661c2dc0": {
+      "score": 90,
+      "comments": 0,
+      "lastSeen": "2026-12-13T13:21:27.560Z"
     }
   },
   "postedHashes": {
@@ -52393,6 +52728,7 @@
     "2026-12-05": "f4bd6ed6e7332fc10fe572c223754190d9640b0ea3c1dd64cf369397c5c5f5cb",
     "2026-12-07": "d5231affde66aaf4873138f4543ca7e18ce497a7d5181b624100c7ee0406cd50",
     "2026-12-09": "75dd655be46bd3718f2d8a1caf3af3e7c1331f3f2cbf7ab8155e99db25eebf4a",
-    "2026-12-11": "062c70e5955cd89d67207b19e97c74c682121bacf2501915d63c6a9e2e0d6484"
+    "2026-12-11": "062c70e5955cd89d67207b19e97c74c682121bacf2501915d63c6a9e2e0d6484",
+    "2026-12-13": "6182db678937bed653b503a5357e870771d909d75ea56c00ce05ea439a99f7e8"
   }
 }
